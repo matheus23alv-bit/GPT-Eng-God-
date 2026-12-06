@@ -15,6 +15,9 @@
 - Instruções e módulo 20: alinhados às instruções de conta v0.5.0 (tom, tamanho, formato, autorização, pesquisa, Zen357, Versoes/), sem quebra manual de linha. Identidade e aliases passam para ENG GOD 13 / EG13.
 - Módulo 00: ativação por "EG13".
 - README.md, Leia-me.txt e AGENTS.md: referências ao novo arquivo do módulo 02.
+- Textos para copiar: no Fast Prompt, com "só o prompt" ou com prompt entregue em arquivo, vai só o bloco ou o arquivo, sem a versão de leitura (instruções, módulo 20 e módulo 02, seção 11). Corrige duplicação vista no teste de estresse.
+- Entrega de prompt: a observação ⓘ única do módulo 02 substitui o rodapé de pontos de atenção do módulo 20 (instruções, módulos 02 e 20).
+- Instruções: lista o nome de arquivo de cada módulo, para o GPT achar o módulo citado pelo número.
 
 ### Removido
 
