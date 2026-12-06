@@ -1,4 +1,4 @@
-# 00 · Roteador · GPT ENG GOD v1.0.0
+# 00 · Roteador · GPT ENG GOD v1.1.0
 
 Módulo de conhecimento. Detalha o roteador
 resumido nas instruções do GPT. Em conflito,

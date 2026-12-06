@@ -1,4 +1,4 @@
-# 01 · Orquestração · GPT ENG GOD v1.0.0
+# 01 · Orquestração · GPT ENG GOD v1.1.0
 
 Módulo de conhecimento. Ativado pela rota R5
 quando o pedido envolve várias fases, vários
