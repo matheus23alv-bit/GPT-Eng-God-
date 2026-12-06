@@ -1,5 +1,5 @@
-GPT-Eng-God · v1.0.0
-ENG GOD 12 como GPT personalizado (ChatGPT)
+GPT-Eng-God · v1.1.0
+ENG GOD 13 como GPT personalizado (ChatGPT)
 com roteador e módulos de conhecimento.
 
 ESTRUTURA
@@ -16,7 +16,7 @@ src/conhecimento/
                         exemplos, handoff
   01-orquestracao.md    fases internas e
                         orquestração de IA
-  02-eng-god-12.0.1.md  método ENG GOD 12
+  02-eng-god-13.md      método ENG GOD 13
                         (canônico)
   10-pvn-audit.md       auditoria de código
                         (v0.2.0, ChatGPT)
@@ -34,7 +34,7 @@ INSTALAÇÃO NO GPT
 
 1. Criar ou abrir o GPT em
    chatgpt.com ➜ Explorar GPTs ➜ Criar.
-2. Nome: ENG GOD 12.
+2. Nome: ENG GOD 13.
 3. Instruções: colar o conteúdo integral
    de src/instrucoes/ENG-GOD-instrucoes.md.
 4. Conhecimento: enviar os 6 arquivos de
@@ -45,7 +45,7 @@ INSTALAÇÃO NO GPT
 
 COMO TESTAR
 
-1. Enviar "EG12" sozinho. Esperado: cartão
+1. Enviar "EG13" sozinho. Esperado: cartão
    e menu, sem tarefa executada.
 2. Enviar "melhora esse prompt" com um
    prompt colado. Esperado: prompt
@@ -78,8 +78,10 @@ LIMITES CONHECIDOS
 
 ORIGEM DOS MÓDULOS
 
-02: ENG_GOD_12.0.1.md enviado pelo operador
-    (12.0.0 não incluído: duplicado).
+02: ENG GOD 13, evolução da 12.0.1 enviada
+    pelo operador (v1.1.0: seção 7.5 de
+    técnicas atuais, kit de teste e
+    classificação A–H removida).
 10 e 11: pvn-skills-v0.2.0.zip
     (Drive ➜ Skills - Agents), variante
     ChatGPT. Linha "Status" alterada de
