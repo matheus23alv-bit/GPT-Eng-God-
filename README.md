@@ -1,6 +1,6 @@
 # GPT-Eng-God-
 
-ENG GOD 12 como GPT personalizado: especialista em engenharia de prompts, orquestração de IA, OCR, análise documental, organização inteligente de arquivos, arquitetura de software, auditoria técnica e automações.
+ENG GOD 13 como GPT personalizado: especialista em engenharia de prompts, orquestração de IA, OCR, análise documental, organização inteligente de arquivos, arquitetura de software, auditoria técnica e automações.
 
 Versão: ver `src/VERSION`.
 
@@ -16,7 +16,7 @@ src/
 └── conhecimento/               (arquivos de "Conhecimento" do GPT)
     ├── 00-roteador.md
     ├── 01-orquestracao.md
-    ├── 02-eng-god-12.0.1.md
+    ├── 02-eng-god-13.md
     ├── 10-pvn-audit.md
     ├── 11-pvn-release.md
     └── 20-perfil-operador.md

@@ -6,7 +6,7 @@ para humanos.
 
 ## O que é
 
-Repositório do GPT personalizado ENG GOD 12:
+Repositório do GPT personalizado ENG GOD 13:
 um arquivo de instruções e módulos de
 conhecimento. Não há código executável,
 build ou testes automatizados.
@@ -34,10 +34,15 @@ Numeração dos módulos:
 - `src/instrucoes/ENG-GOD-instrucoes.md`
   deve ficar abaixo de 8000 caracteres.
   Conferir com `wc -m` após editar.
-- `02-eng-god-12.0.1.md` é texto canônico do
+- `02-eng-god-13.md` é texto canônico do
   método. Não editar o conteúdo; uma nova
   versão do método entra como novo arquivo
   e o antigo sai (sem duplicados).
+- A versão do método ENG GOD sobe de 1 em 1,
+  sem decimal (12, 13, 14...). O número
+  aparece no nome do arquivo, no cartão e
+  no título. `src/VERSION` é a versão do
+  GPT e segue o formato X.Y.Z.
 - Módulos 10 e 11 vêm do pacote
   pvn-skills. Alterar só com pedido.
 - Sem arquivos duplicados, backup, legado

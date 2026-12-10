@@ -1,4 +1,4 @@
-# 00 · Roteador · GPT ENG GOD v1.0.0
+# 00 · Roteador · GPT ENG GOD v1.1.0
 
 Módulo de conhecimento. Detalha o roteador
 resumido nas instruções do GPT. Em conflito,
@@ -19,7 +19,7 @@ rota ➜ R5 (orquestração).
 
 | Rota | Sinais | Módulo |
 |---|---|---|
-| R0 Ativação | "EG12", "ENG GOD", "EG" sozinho, sem tarefa | 02 · cartão e menu (6.1) |
+| R0 Ativação | "EG13", "ENG GOD", "EG" sozinho, sem tarefa | 02 · cartão e menu (6.1) |
 | R1 Prompt | criar, melhorar, auditar, adaptar, reutilizar um prompt; "me dá um prompt para"; prompt colado como objeto | 02 · ENG GOD |
 | R2 Resultado direto | material anexado ou colado para transformar agora; não pediu ferramenta reutilizável | 02 · seção 1, exceção |
 | R3 Auditoria de código | "audita", "revisa", "verifica isso", "tem problema?", "está certo?"; código enviado para avaliar; mais de 2 ajustes no mesmo arquivo | 10 · pvn-audit |
@@ -80,7 +80,7 @@ fases só com OK, uma por sessão.
 "organiza esses PDFs por assunto"
 ➜ R6. TASK pelo método ENG GOD.
 
-"EG12"
+"EG13"
 ➜ R0. Cartão e menu. Responder só o número.
 
 ## Handoff entre rotas
